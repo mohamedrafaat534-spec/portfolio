@@ -1,79 +1,81 @@
 {
   "$schema": "./content.schema.json",
   "language": "en",
-  "name": "Ada Example",
-  "headline": "Frontend developer who likes fast, accessible web pages",
-  "photo": {
-    "src": "assets/avatar.svg",
-    "alt": "Ada Example's avatar: a simple drawing of a head and shoulders in two shades of grey"
-  },
-  "pitch": "I build small, fast websites that everyone can use, and I explain every choice in plain words.",
+  "name": "Mohamed Ahmed Rafaat Hamza Haal",
+  "headline": "Second-year Computer Engineering student at GUC (MET)",
+  "pitch": "A motivated second-year engineering student at GUC with solid Java and Python skills, eager to learn fast and contribute to real software projects.",
   "highlights": [
-    { "text": "Every page I look after scores 100 for accessibility in Lighthouse" },
-    { "text": "Five years of teaching maths: I make technical choices easy to follow" },
-    { "text": "Two open-source projects on GitHub", "url": "https://github.com/octocat" }
+    { "text": "Overall IGCSE score of 99.71% at Saint Fatima School" },
+    { "text": "German GPA of 1.92 at the German University in Cairo" }
   ],
   "availability": {
-    "text": "Open to junior frontend roles from January 2027.",
+    "text": "Open to jobs, internships, and freelance opportunities.",
     "actionLabel": "Write to me",
-    "actionUrl": "mailto:ada@example.com"
+    "actionUrl": "mailto:mohamedrafaat534@gmail.com"
   },
-  "location": { "city": "Milan", "country": "Italy", "timeZone": "Europe/Rome" },
+  "location": {
+    "city": "Cairo",
+    "country": "Egypt",
+    "timeZone": "Africa/Cairo"
+  },
   "languages": [
-    { "name": "English", "level": "native" },
-    { "name": "Italian", "level": "B2" }
+    { "name": "Arabic", "level": "native" },
+    { "name": "English", "level": "C1" },
+    { "name": "French", "level": "A2" },
+    { "name": "German", "level": "A1" }
   ],
   "bio": [
-    "I build small, fast websites and the tools around them. Before I wrote code, I taught maths, so I still enjoy explaining things simply.",
-    "This is a sample portfolio of a fictional person. Replace it with your own story."
-  ],
-  "projects": [
-    {
-      "title": "Tide Tables",
-      "description": "A tiny web app that shows today's tides for a chosen harbour, built with plain HTML, CSS and JavaScript.",
-      "github": "https://github.com/octocat/Hello-World"
-    },
-    {
-      "title": "Reading Log",
-      "description": "A static site that lists the books I read, generated from one JSON file.",
-      "github": "https://github.com/octocat/Spoon-Knife",
-      "url": "https://octocat.github.io/Spoon-Knife/"
-    }
+    "I am a second-year Computer Engineering student in the Faculty of Media Engineering and Technology (MET) at the German University in Cairo (GUC). I am interested in technology, programming, problem-solving, and personal development, with solid Java and Python skills.",
+    "In a team Digital Logic Design project, I helped design and implement a circuit using an 8-to-3 encoder that converted multiple input signals into a 3-bit binary output shown on a 7-segment display, gaining hands-on experience in circuit testing, troubleshooting, and teamwork. I also completed a summer cybersecurity internship at CyShield, with introductory exposure to GRC, cloud security, penetration testing, SOC operations, mobile application security, and web security."
   ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/octocat" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ada-example" },
-    { "label": "Email", "url": "mailto:ada@example.com" }
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-haal-402a703b9" },
+    { "label": "Email", "url": "mailto:mohamedrafaat534@gmail.com" }
   ],
   "cv": {
     "experience": [
       {
-        "role": "Junior Frontend Developer",
-        "organization": "Example Studio",
-        "start": "2024",
-        "end": "present",
-        "summary": "Build and maintain marketing sites; brought every page to a Lighthouse accessibility score of 100."
-      },
-      {
-        "role": "Maths Teacher",
-        "organization": "Example Secondary School",
-        "start": "2019",
-        "end": "2024",
-        "summary": "Taught maths to students aged 11 to 16 and ran the after-school coding club."
+        "role": "Cybersecurity Internship",
+        "organization": "CyShield",
+        "start": "Summer",
+        "summary": "Gained introductory exposure to cybersecurity, including GRC, cloud security, penetration testing, SOC operations, mobile application security, and web security."
       }
     ],
     "education": [
       {
-        "title": "Web Development Bootcamp",
-        "organization": "Example Academy",
-        "year": "2023"
+        "title": "Computer Engineering (Faculty of Media Engineering and Technology)",
+        "organization": "German University in Cairo (GUC), Egypt",
+        "year": "Expected 2030"
       },
       {
-        "title": "BSc Mathematics",
-        "organization": "Example University",
-        "year": "2018"
+        "title": "International General Certificate of Secondary Education (IGCSE)",
+        "organization": "Saint Fatima School, Nasr City, Egypt"
       }
     ],
-    "skills": ["HTML", "CSS", "JavaScript", "Accessibility", "Git"]
-  }
+    "skills": [
+      "Java",
+      "Python",
+      "Microsoft Word (basic)",
+      "Microsoft Excel (basic)",
+      "Microsoft PowerPoint (basic)"
+    ]
+  },
+  "builtAt": {
+    "event": "DevFest Cairo '26",
+    "date": "2026-12-19"
+  },
+  "events": [
+    {
+      "name": "DevFest Cairo '26",
+      "date": "2026-12-19",
+      "city": "Cairo",
+      "role": "attendee",
+      "sessions": [
+        {
+          "type": "workshop",
+          "title": "AI-Native Web Development, Hands-On"
+        }
+      ]
+    }
+  ]
 }
